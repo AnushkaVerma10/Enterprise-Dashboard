@@ -1,0 +1,66 @@
+Year,Website_Visits_Mn,
+2021,45,
+2022,52,
+2023,60,
+2024,68,
+2025,75,
+,,
+Year,Followers (Mn),YoY Growth
+2021,9,—
+2022,10.5,0.17
+2023,12.3,0.17
+2024,14.2,0.15
+2025,16,0.13
+,,
+Year,Revenue_Growth_float,
+2021,0.086,
+2022,0.168,
+2023,0.176,
+2024,0.068,
+2025,0.06,
+,,
+Year,Large_Deals_Signed_float,Total_Deal_Value_USD_bn
+2021,20,6
+2022,35,10
+2023,45,12.2
+2024,55,13.5
+2025,60,14.8
+,,
+Year,Top 5 Clients Revenue,Top 10 Clients Revenue
+2021,13%,20%
+2022,12%,19%
+2023,11%,18%
+2024,10%,17%
+2025,9%,16%
+,,
+Industry Vertical,Revenue Share,
+BFSI,32%,
+Retail & CPG,16%,
+Manufacturing,15%,
+Technology & Services,10%,
+Telecom & Media,8%,
+Life Sciences & Healthcare,7%,
+Energy & Utilities,6%,
+Others,6%,
+,,
+Year,Region,Revenue Share (%)
+2021,North America,50
+2021,Europe,30
+2021,India,7
+2021,Rest of World,13
+2022,North America,51
+2022,Europe,29
+2022,India,7
+2022,Rest of World,13
+2023,North America,52
+2023,Europe,28
+2023,India,8
+2023,Rest of World,12
+2024,North America,52
+2024,Europe,27
+2024,India,8
+2024,Rest of World,13
+2025,North America,53
+2025,Europe,26
+2025,India,8
+2025,Rest of World,13
